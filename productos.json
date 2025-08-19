@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nombre": "Pastel de Chocolate",
+    "precio": 20000,
+    "imagen": "img/pastel_chocolate.jpg",
+    "descripcion": "Delicioso pastel de chocolate con cobertura cremosa."
+  },
+  {
+    "id": 2,
+    "nombre": "Tarta de Fresas",
+    "precio": 25000,
+    "imagen": "img/tarta_fresas.jpg",
+    "descripcion": "Tarta fresca con crema y fresas naturales."
+  }
+]
